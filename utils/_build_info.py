@@ -3,7 +3,7 @@
 Not imported by the application. Safe to regenerate on every CI run.
 """
 
-BUILD_ID = "20261203.194532"
-BUILD_HASH = "fc8bdabe3298"
-BUILT_AT_UTC = "2026-12-03T11:45:32Z"
-BUILT_AT_PHT = "2026-12-03 19:45:32 PHT"
+BUILD_ID = "20261204.030151"
+BUILD_HASH = "c3ece2028ef0"
+BUILT_AT_UTC = "2026-12-03T19:01:51Z"
+BUILT_AT_PHT = "2026-12-04 03:01:51 PHT"
